@@ -6,6 +6,14 @@ updates:
       interval: weekly
     open-pull-requests-limit: 10
     target-branch: main
+    ignore:
+      # PrimeVue 5+ / @primeuix/themes 3+ require a commercial PrimeUI license key; stay on MIT 4.x.
+      - dependency-name: "primevue"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@primevue/*"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@primeuix/*"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: pip
     directory: /backend
