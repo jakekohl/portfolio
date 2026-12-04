@@ -119,7 +119,7 @@ const toggleSidebar = () => {
     </div>
 
     <!-- Mobile Sidebar -->
-    <PrimeSidebar 
+    <PrimeDrawer
       v-model:visible="sidebarVisible" 
       position="left"
       class="mobile-sidebar"
@@ -162,7 +162,7 @@ const toggleSidebar = () => {
           </a>
         </div>
       </div>
-    </PrimeSidebar>
+    </PrimeDrawer>
   </div>
 </template>
 
@@ -313,11 +313,7 @@ const toggleSidebar = () => {
   background: var(--color-background-primary) !important;
 }
 
-.mobile-sidebar :deep(.p-sidebar) {
-  background: var(--color-background-primary) !important;
-}
-
-.mobile-sidebar :deep(.p-sidebar-content) {
+.mobile-sidebar .p-drawer-content {
   background: var(--color-background-primary) !important;
 }
 
