@@ -12,13 +12,7 @@ jobs:
     if: github.actor == 'dependabot[bot]'
     runs-on: ubuntu-latest
     steps:
-      # Personal repos cannot add Dependabot as a ruleset bypass actor, so approve
-      # with a user token to satisfy CODEOWNERS / required reviews.
-      - name: Approve Dependabot PR
-        run: gh pr review --approve "$PR_URL"
-        env:
-          PR_URL: ${{ github.event.pull_request.html_url }}
-          GH_TOKEN: ${{ secrets.DEPENDABOT_AUTOMERGE_TOKEN }}
+      # Approval is left to a human reviewer; once approved and checks pass, the PR merges.
       - name: Enable auto-merge
         run: gh pr merge --auto --squash "$PR_URL"
         env:

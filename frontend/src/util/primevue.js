@@ -12,7 +12,7 @@ import ProgressBar from 'primevue/progressbar';
 import ProgressSpinner from 'primevue/progressspinner';
 import Dialog from 'primevue/dialog';
 import Select from 'primevue/select';
-import Sidebar from 'primevue/sidebar';
+import Drawer from 'primevue/drawer';
 import Tooltip from 'primevue/tooltip';
 
 // Orange theme configuration for PrimeVue
@@ -73,7 +73,7 @@ export default {
     app.component('PrimeProgressBar', ProgressBar);
     app.component('PrimeProgressSpinner', ProgressSpinner);
     app.component('PrimeDialog', Dialog);
-    app.component('PrimeSidebar', Sidebar);
+    app.component('PrimeDrawer', Drawer);
     app.component('PrimeSelect', Select);
 
     // Register tooltip directive globally
