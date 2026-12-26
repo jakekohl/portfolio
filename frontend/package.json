@@ -45,7 +45,7 @@
     "eslint-nibble": "^9.1.1",
     "eslint-plugin-cypress": "^7.2.1",
     "eslint-plugin-import": "^2.32.0",
-    "eslint-plugin-vue": "~10.13.0",
+    "eslint-plugin-vue": "~10.14.0",
     "globals": "^17.14.0",
     "playwright": "^1.65.2",
     "sass-embedded": "^1.108.2",
